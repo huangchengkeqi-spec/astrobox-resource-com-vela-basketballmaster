@@ -1,0 +1,31 @@
+{
+  "item": {
+    "id": "com.vela.basketballmaster",
+    "restype": "quick_app",
+    "name": "篮球高手",
+    "description": "篮球高手（BASKETBALL MASTER）\n一句话：手环上的街头篮球——上滑蓄力、双筐对攻、一局 15 分钟，为 Vela 5.0 而生的像素风 1v1 竞技快应用。\n\n平台/形态：小米 Vela 快应用\n玩法：\n全场双篮筐 1v1 · 15 分钟，三档难度 AI（初级·街头新手 / 普通·球场主力 / 高级·灌篮王）\n自由练习（单人左右双筐自由投扣，STK 连中计数）+ 生涯战绩/比赛记录\n设置页：画质档位（含满特效）、震动/音效开关、操作提示条、横屏操控图解\n操作：上滑起跳投篮（可按住蓄力）、斜上滑上篮/后仰、双击左右半屏突破/后仰拉开、靠近自动蹲防、双击加速/抢断、上滑盖帽\n投篮系统（v2.3.0 重做）：上滑即蓄力，~0.78s 充满（琥珀色条、右端绿区），松手出手；≥92% 为 PERFECT 绿区、<42% 为 GOOD 封顶；防守占位即可压低命中）；全场强投满蓄力也只有 ~40%\n画面/技术：左右半场 0px 镜像误差的双篮筐球场（夜景天穹 + 射灯 + 城市天际线）、转播级对称 HUD；纯 ES 引擎、零每帧堆分配",
+    "preview": [
+      "media/01_home.png",
+      "media/02_settings.png",
+      "media/03_practice.png",
+      "media/04_jump_shot.png"
+    ],
+    "icon": "media/logo.png",
+    "cover": "media/basketball_master_gradient_promo_3x2.png",
+    "author": [
+      {
+        "name": "xiaozhukeqi",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmb10p": {
+      "version": "2.3.0",
+      "file_name": "downloads/com.vela.basketballmaster.release.2.3.0.rpk",
+      "versionCode": 5
+    }
+  },
+  "ext": {}
+}
